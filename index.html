@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vedavyas | AI & ML Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+padding:25px 10%;
+position:fixed;
+width:100%;
+background:#0f172a;
+}
+
+header h2{
+color:#38bdf8;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-weight:400;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+background:linear-gradient(90deg,#38bdf8,#6366f1);
+-webkit-background-clip:text;
+color:transparent;
+animation:fade 2s ease;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+opacity:0.8;
+}
+
+.btn{
+margin-top:30px;
+padding:12px 28px;
+background:#38bdf8;
+border-radius:30px;
+color:black;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+section{
+padding:100px 10%;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+footer{
+text-align:center;
+padding:40px;
+opacity:0.6;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Vedavyas</h2>
+
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Vedavyas Narra</h1>
+<p>AI & Machine Learning Developer</p>
+
+<a href="#projects" class="btn">View My Work</a>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="about">
+
+<p>
+I am an AI & Machine Learning student passionate about building intelligent systems, automation tools, and scalable software solutions.
+</p>
+
+<p>
+Currently exploring machine learning, automation, and AI-driven applications while building real-world projects.
+</p>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>AI News Scraper</h3>
+<p>Automated system that collects and processes news articles using Python and automation tools.</p>
+</div>
+
+<div class="card">
+<h3>Job Automation Bot</h3>
+<p>Automation bot that extracts job listings and stores structured data for analysis.</p>
+</div>
+
+<div class="card">
+<h3>Machine Learning Models</h3>
+<p>Built predictive models and data analysis pipelines using Python and ML libraries.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: vedavyas@email.com</p>
+<p>GitHub: github.com/Vedavyas1234</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Vedavyas</p>
+
+</footer>
+
+</body>
+</html>
